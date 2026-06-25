@@ -132,10 +132,8 @@ Developed an interactive Power BI dashboard featuring:
 
 ## Dashboard Preview
 
-```
-<img width="1462" height="847" alt="Dashboard" src="https://github.com/user-attachments/assets/804481ff-01b2-4388-b024-882e22d74765" />
+<img width="1462" height="847" alt="Dashboard" src="https://github.com/user-attachments/assets/e9f364be-6d22-4fad-ba7e-977691ed9ca3" />
 
-```
 
 ---
 
